@@ -6,6 +6,14 @@ Open Instagram (or any time-wasting app) and your phone roasts you, out loud, in
 
 Built in SwiftUI with no dependencies. It works on a **free Apple ID**: no paid developer account needed.
 
+<p align="center">
+  <img src="docs/shots/0.jpg" width="160" alt="Home screen with today's damage counter">
+  <img src="docs/shots/1.jpg" width="160" alt="Instagram roast card">
+  <img src="docs/shots/2.jpg" width="160" alt="YouTube roast card">
+  <img src="docs/shots/3.jpg" width="160" alt="LinkedIn roast card">
+  <img src="docs/shots/4.jpg" width="160" alt="Scoreboard with most-wanted apps">
+</p>
+
 ## How it works
 
 Apple's Screen Time shield APIs (Family Controls) require a paid developer account, so Roast Me uses **Shortcuts automations** instead:
