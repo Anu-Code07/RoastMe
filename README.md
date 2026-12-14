@@ -1,5 +1,7 @@
 # Roast Me 🔥🎤
 
+<p align="center"><a href="docs/demo.mp4"><img src="docs/demo.gif" width="300" alt="Roast Me demo: the app roasting Instagram, YouTube and LinkedIn opens"></a><br><sub>Tap for the full demo with sound</sub></p>
+
 Open Instagram (or any time-wasting app) and your phone roasts you, out loud, in a sassy human voice. Roasts escalate through five tiers as your daily opens climb, switch to night roasts after 11pm, and LinkedIn, Instagram, YouTube, Swiggy, Zomato and Blinkit get their own app-specific burns.
 
 Built in SwiftUI with no dependencies. It works on a **free Apple ID**: no paid developer account needed.
