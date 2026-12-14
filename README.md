@@ -71,9 +71,3 @@ Any app works. For popular apps, "Let me in anyway" jumps straight back into the
 | `tools/render_voices.mjs` | Pre-renders offline voices for `AppRoasts.swift` into `RoastMe/Voices` |
 
 To swap the model, change `Config.groqModel` in `Groq.swift`.
-
-## Tips for filming
-
-- Silent mode doesn't mute roasts (they play through the playback audio session), but turn the volume up.
-- To get through the tiers fast for a demo, open the app repeatedly. The tier-change slam plays on the home screen.
-- Turn on Reduce Motion to disable shake, glitch and flicker.
